@@ -2,7 +2,7 @@
 
 ![tock screenshot](assets/screenshot.png)
 
-*tock* is a small keyboard-first terminal timer.
+**tock** is a small keyboard-first terminal timer.
 
 I got a little tired of using the GNOME clock app. It works, but using it with only the keyboard is kind of annoying, and I did not want to waste time searching for some other tool that does the same thing. So I just vibecoded this instead, and it is nice.
 
