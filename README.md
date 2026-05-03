@@ -46,3 +46,10 @@ I got a little tired of using the GNOME clock app. It works, but using it with o
 | `d` | Delete timer |
 | `?` | Show help menu |
 | `q` | Quit |
+
+## Todo
+
+- [x] Stopwatch
+- [x] Pomodoro
+- [x] Persistence
+- [ ] Daemon mode
